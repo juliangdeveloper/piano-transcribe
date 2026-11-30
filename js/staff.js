@@ -313,7 +313,6 @@
     return {
       rows: rows,
       staveWidth: staveWidth,
-      logicalWidth: logicalWidth,
       displayWidth: displayWidth,
       displayHeight: Math.ceil(height * scale),
       scale: scale
