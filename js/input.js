@@ -61,7 +61,6 @@
   return {
     MIC_ERROR: MIC_ERROR,
     PREAMP_GAIN: PREAMP_GAIN,
-    MIDI_STATUS: MIDI_STATUS,
     micErrorMessage: micErrorMessage,
     preampGain: preampGain,
     decodeMidi: decodeMidi,

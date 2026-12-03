@@ -353,22 +353,14 @@
     CLEF: CLEF,
     KIND: KIND,
     BAND: BAND,
-    OTTAVA: OTTAVA,
-    SPLIT_MIDI: SPLIT_MIDI,
-    OTTAVA_BELOW_MIDI: OTTAVA_BELOW_MIDI,
-    REST_KEY: REST_KEY,
     LAYOUT: LAYOUT,
     restKey: restKey,
-    spellKey: spellKey,
-    measureMidis: measureMidis,
-    staffKind: staffKind,
     planNote: planNote,
     planMeasure: planMeasure,
     layout: layout,
     beatSplits: beatSplits,
     makeRow: makeRow,
     buildMeasure: buildMeasure,
-    ottavaRuns: ottavaRuns,
     draw: draw
   };
 });
