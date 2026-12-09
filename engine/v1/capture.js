@@ -144,7 +144,7 @@ function noteFromMidi(midi) {
 }
 
 var INTERFACE = 1;
-var VERSION = '1.14.6';
+var VERSION = '1.14.7';
 var HOP_MS = 20;
 
 var MIN_RUN = 2;

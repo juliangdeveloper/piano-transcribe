@@ -27,12 +27,13 @@ const out = session.hop(frame, sampleRate, performance.now());
 - [`examples/minimal.html`](examples/minimal.html) escucha el micrófono y descarga el MIDI en unas 50 líneas.
 - [piano-magic](https://github.com/juliangdeveloper/piano-magic) lo usa así para su combate.
 
-### API (`engine/v1`, versión 1.14.6)
+### API (`engine/v1`, versión 1.14.7)
 | Función | Qué hace |
 | --- | --- |
 | `createCapture(opts)` | Crea una sesión: `profile`, `maxVoices`, `a4` y `score: { bpm, timeSig, clef }`. |
 | `session.hop` · `press` · `release` | Alimentan la sesión con audio o con notas MIDI/teclado. |
 | `session.score()` · `setScore({ bpm, timeSig })` | Leen la partitura o cambian tempo y compás. |
+| `session.scoreOptions()` | Devuelve el tempo, el compás y la clave de la sesión: `{ bpm, timeSig, clef }`. Por defecto 80, `4/4` y `treble`; se fijan en `createCapture({ score })` y `setScore` cambia tempo y compás. |
 | `session.held()` · `advance` · `releaseSource` · `reset` | Notas sonando, avanzar el tiempo, soltar una fuente y empezar de cero. |
 | `toMidi(score)` · `toMusicXML(score)` | Exportan la partitura. |
 | `detectPitch(buffer, sampleRate)` | Detecta la frecuencia de un bloque de audio. |
