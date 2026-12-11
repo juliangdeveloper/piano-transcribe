@@ -262,10 +262,6 @@
     eventsToScore: eventsToScore,
     quantizeDuration: quantizeDuration,
     midiToKey: midiToKey,
-    defaults: defaults,
-    DEFAULT_BPM: DEFAULT_BPM,
-    DEFAULT_TIME_SIG: DEFAULT_TIME_SIG,
-    MIDI_8VB_BELOW: MIDI_8VB_BELOW,
-    DURATION_TABLE: DURATION_TABLE
+    defaults: defaults
   };
 });
